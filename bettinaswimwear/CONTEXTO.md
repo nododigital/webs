@@ -7,6 +7,9 @@
 
 ## 1. Estado Actual y Cambios Recientes (Lo que ya está hecho)
 
+* **Bloque de Descuento (20% OFF):**
+  * Se actualizó la imagen del bloque de descuento en `index.html` con la nueva referencia `bendita_rosado.png` desde Cloudinary (`v1794158954/bettinaswimwear/catalogo/bendita/rosado/bendita_rosado.png`), manteniendo intactas las optimizaciones web de Cloudinary (`f_auto,q_auto,c_scale,w_1280`) y el atributo `alt="Mujer en traje de baño"`.
+
 ### Catálogo de Referencias y Variantes
 * **Grilla Responsive (4 columnas Desktop / 2 columnas Mobile):**
   * **Desktop (laptops 1366px y pantallas >= 1024px):** 4 columnas por fila. Las 12 referencias se distribuyen exactamente en **3 filas de 4 columnas**.
