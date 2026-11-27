@@ -1,6 +1,6 @@
 # Contexto del Proyecto — Bettina Swimwear
 
-> **Última actualización:** 13 de Noviembre, 2026  
+> **Última actualización:** 26 de Noviembre, 2026  
 > **Archivo de control:** `CONTEXTO.md` (Memoria persistente según regla `@AGENTS.md`)
 
 ---
@@ -15,8 +15,9 @@
   * **Desktop (laptops 1366px y pantallas >= 1024px):** 4 columnas por fila. Las 12 referencias se distribuyen exactamente en **3 filas de 4 columnas**.
   * **Mobile:** 2 columnas por fila. Las 12 referencias se distribuyen en **6 filas de 2 columnas**.
   * **Banners de Tarjetas con Proporción Cuadrada:** Se ajustó `.card-categoria img.banner` a `aspect-ratio: 1 / 1; height: auto;`, mostrando las imágenes en su encuadre 1:1 original sin cortes de cabecera ni laterales.
-* **Actualización de Imágenes Cloudinary (Recorte Cuadrado 1024x1024):** Se actualizaron los campos de imágenes en `appData.categorias` a partir de `catalogo_cloudinary.json`, incorporando las nuevas versiones optimizadas y recortadas a formato cuadrado por el usuario.
+* **Actualización de Imágenes Cloudinary (Sincronización con `catalogo_cloudinary.json`):** Se sincronizaron todos los campos de imágenes (`refImg`, `refFoto`, `fotos`) en `appData.categorias` a partir de `catalogo_cloudinary.json`, incluyendo las nuevas versiones (`v1795750...`) para **Palma (Blanco)**, **Saint (Terracota)**, **Marina**, **Bendita**, **Marfil** y **Sirena**.
 * **Ajustes en Referencias (Imágenes y Variantes):**
+  * **Solea (Actualización de Imagen):** Se actualizó la imagen de referencia y variante a la nueva fotografía Cloudinary (`sh0rcisrrupe82btxlcg.jpg` - `v1795748190`).
   * **Palma (Unificación a Variante Blanco con Slides):** Se unificaron las variantes "Rosado" y "Verde Oliva" en una sola variante denominada **"Blanco"**, integrando sus 2 fotografías en carrusel deslizable con autoplay.
   * **Arena (Variante Negro):** Se reemplazó la imagen previa por `Gemini_Generated_Image_b7q0xwb7q0xwb7q0.jfif`, optimizada a $1024 \times 1024$ px y subida a Cloudinary como `bettinaswimwear/catalogo/arena/negro/arena_negro.jpg` (`v1794590805`).
   * **Luna Mare (Variante Dorado):** Se eliminó la foto secundaria `luna_mare_foto.jpg`, quedando únicamente con `luna_mare_dorado_sin_pareo.png`.

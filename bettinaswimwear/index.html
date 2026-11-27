@@ -830,7 +830,7 @@
             if (!ref) return '';
             if (ref.includes('res.cloudinary.com') && ref.includes('/image/upload/')) {
                 if (ref.includes('/image/upload/f_auto') || ref.includes('/image/upload/c_')) {
-                    return ref;
+                    return ref.replace(/\/image\/upload\/[^/]+\//, `/image/upload/f_auto,q_auto,w_${width},c_limit/`);
                 }
                 return ref.replace('/image/upload/', `/image/upload/f_auto,q_auto,w_${width},c_limit/`);
             }
@@ -855,245 +855,245 @@
             },
             categorias: [
                 {
-                    "nombre": "Arena",
-                    "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1794381176/bettinaswimwear/catalogo/arena/azul/arena_azul_editorial.jpg",
-                    "variantes": [
-                        {
-                            "nombre": "Azul",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381176/bettinaswimwear/catalogo/arena/azul/arena_azul_editorial.jpg",
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381178/bettinaswimwear/catalogo/arena/azul/arena_azul_catalogo.png"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381176/bettinaswimwear/catalogo/arena/azul/arena_azul_editorial.jpg",
-                            "valor": 250000
-                        },
-                        {
-                            "nombre": "Dorado",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794158909/bettinaswimwear/catalogo/arena/dorado/arena_dorado.png"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794158909/bettinaswimwear/catalogo/arena/dorado/arena_dorado.png",
-                            "valor": 250000
-                        },
-                        {
-                            "nombre": "Negro",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794590805/bettinaswimwear/catalogo/arena/negro/arena_negro.jpg"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794590805/bettinaswimwear/catalogo/arena/negro/arena_negro.jpg",
-                            "valor": 250000
-                        }
-                    ]
+                                "nombre": "Arena",
+                                "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1794381176/bettinaswimwear/catalogo/arena/azul/arena_azul_editorial.jpg",
+                                "variantes": [
+                                                {
+                                                                "nombre": "Azul",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381176/bettinaswimwear/catalogo/arena/azul/arena_azul_editorial.jpg",
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381178/bettinaswimwear/catalogo/arena/azul/arena_azul_catalogo.png"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381176/bettinaswimwear/catalogo/arena/azul/arena_azul_editorial.jpg",
+                                                                "valor": 250000
+                                                },
+                                                {
+                                                                "nombre": "Dorado",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794158909/bettinaswimwear/catalogo/arena/dorado/arena_dorado.png"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794158909/bettinaswimwear/catalogo/arena/dorado/arena_dorado.png",
+                                                                "valor": 250000
+                                                },
+                                                {
+                                                                "nombre": "Negro",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794590805/bettinaswimwear/catalogo/arena/negro/arena_negro.jpg"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794590805/bettinaswimwear/catalogo/arena/negro/arena_negro.jpg",
+                                                                "valor": 250000
+                                                }
+                                ]
                 },
                 {
-                    "nombre": "Azure",
-                    "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1794381184/bettinaswimwear/catalogo/azure/blanco_y_dorado/azure_blanco_y_dorado.png",
-                    "variantes": [
-                        {
-                            "nombre": "Blanco y Dorado",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381184/bettinaswimwear/catalogo/azure/blanco_y_dorado/azure_blanco_y_dorado.png"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381184/bettinaswimwear/catalogo/azure/blanco_y_dorado/azure_blanco_y_dorado.png",
-                            "valor": 250000
-                        },
-                        {
-                            "nombre": "Negro",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381188/bettinaswimwear/catalogo/azure/negro/azure_negro_foto.jpg",
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794158920/bettinaswimwear/catalogo/azure/negro/azure_negro.png"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381188/bettinaswimwear/catalogo/azure/negro/azure_negro_foto.jpg",
-                            "valor": 250000
-                        },
-                        {
-                            "nombre": "Rojo",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381216/bettinaswimwear/catalogo/azure/rojo/azure_rojo.png"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381216/bettinaswimwear/catalogo/azure/rojo/azure_rojo.png",
-                            "valor": 250000
-                        },
-                        {
-                            "nombre": "Verde Oliva",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381236/bettinaswimwear/catalogo/azure/verde_oliva/azure_verdde_oliva.jpg",
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381247/bettinaswimwear/catalogo/azure/verde_oliva/azure_verde_oliva.png"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381236/bettinaswimwear/catalogo/azure/verde_oliva/azure_verdde_oliva.jpg",
-                            "valor": 250000
-                        }
-                    ]
+                                "nombre": "Azure",
+                                "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1794381184/bettinaswimwear/catalogo/azure/blanco_y_dorado/azure_blanco_y_dorado.png",
+                                "variantes": [
+                                                {
+                                                                "nombre": "Blanco y Dorado",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381184/bettinaswimwear/catalogo/azure/blanco_y_dorado/azure_blanco_y_dorado.png"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381184/bettinaswimwear/catalogo/azure/blanco_y_dorado/azure_blanco_y_dorado.png",
+                                                                "valor": 250000
+                                                },
+                                                {
+                                                                "nombre": "Negro",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381188/bettinaswimwear/catalogo/azure/negro/azure_negro_foto.jpg",
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794158920/bettinaswimwear/catalogo/azure/negro/azure_negro.png"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381188/bettinaswimwear/catalogo/azure/negro/azure_negro_foto.jpg",
+                                                                "valor": 250000
+                                                },
+                                                {
+                                                                "nombre": "Rojo",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381216/bettinaswimwear/catalogo/azure/rojo/azure_rojo.png"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381216/bettinaswimwear/catalogo/azure/rojo/azure_rojo.png",
+                                                                "valor": 250000
+                                                },
+                                                {
+                                                                "nombre": "Verde Oliva",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381236/bettinaswimwear/catalogo/azure/verde_oliva/azure_verdde_oliva.jpg",
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381247/bettinaswimwear/catalogo/azure/verde_oliva/azure_verde_oliva.png"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381236/bettinaswimwear/catalogo/azure/verde_oliva/azure_verdde_oliva.jpg",
+                                                                "valor": 250000
+                                                }
+                                ]
                 },
                 {
-                    "nombre": "Luna Mare",
-                    "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1794381250/bettinaswimwear/catalogo/luna_mare/azul_y_dorado/luna_mare_azul_y_dorado_1.jpg",
-                    "variantes": [
-                        {
-                            "nombre": "Azul y Dorado",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381250/bettinaswimwear/catalogo/luna_mare/azul_y_dorado/luna_mare_azul_y_dorado_1.jpg",
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381255/bettinaswimwear/catalogo/luna_mare/azul_y_dorado/luna_mare_azul_y_dorado.jpg"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381250/bettinaswimwear/catalogo/luna_mare/azul_y_dorado/luna_mare_azul_y_dorado_1.jpg",
-                            "valor": 280000
-                        },
-                        {
-                            "nombre": "Dorado",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381269/bettinaswimwear/catalogo/luna_mare/dorado/luna_mare_dorado_sin_pareo.png"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381269/bettinaswimwear/catalogo/luna_mare/dorado/luna_mare_dorado_sin_pareo.png",
-                            "valor": 280000
-                        },
-                        {
-                            "nombre": "Gris",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794590345/bettinaswimwear/catalogo/luna_mare/gris/luna_mare_gris.jpg"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794590345/bettinaswimwear/catalogo/luna_mare/gris/luna_mare_gris.jpg",
-                            "valor": 280000
-                        }
-                    ]
+                                "nombre": "Luna Mare",
+                                "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1794381250/bettinaswimwear/catalogo/luna_mare/azul_y_dorado/luna_mare_azul_y_dorado_1.jpg",
+                                "variantes": [
+                                                {
+                                                                "nombre": "Azul y Dorado",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381250/bettinaswimwear/catalogo/luna_mare/azul_y_dorado/luna_mare_azul_y_dorado_1.jpg",
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381255/bettinaswimwear/catalogo/luna_mare/azul_y_dorado/luna_mare_azul_y_dorado.jpg"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381250/bettinaswimwear/catalogo/luna_mare/azul_y_dorado/luna_mare_azul_y_dorado_1.jpg",
+                                                                "valor": 280000
+                                                },
+                                                {
+                                                                "nombre": "Dorado",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381269/bettinaswimwear/catalogo/luna_mare/dorado/luna_mare_dorado_sin_pareo.png"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381269/bettinaswimwear/catalogo/luna_mare/dorado/luna_mare_dorado_sin_pareo.png",
+                                                                "valor": 280000
+                                                },
+                                                {
+                                                                "nombre": "Gris",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794590345/bettinaswimwear/catalogo/luna_mare/gris/luna_mare_gris.jpg"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794590345/bettinaswimwear/catalogo/luna_mare/gris/luna_mare_gris.jpg",
+                                                                "valor": 280000
+                                                }
+                                ]
                 },
                 {
-                    "nombre": "Perla",
-                    "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1794381276/bettinaswimwear/catalogo/perla/perla/perla_y_acesiorios.jpg",
-                    "variantes": [
-                        {
-                            "nombre": "Perla",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381276/bettinaswimwear/catalogo/perla/perla/perla_y_acesiorios.jpg",
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381285/bettinaswimwear/catalogo/perla/perla/perla_1.png",
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794158938/bettinaswimwear/catalogo/perla/perla/perla.png"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381276/bettinaswimwear/catalogo/perla/perla/perla_y_acesiorios.jpg",
-                            "valor": 250000
-                        }
-                    ]
+                                "nombre": "Perla",
+                                "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1794381276/bettinaswimwear/catalogo/perla/perla/perla_y_acesiorios.jpg",
+                                "variantes": [
+                                                {
+                                                                "nombre": "Perla",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381276/bettinaswimwear/catalogo/perla/perla/perla_y_acesiorios.jpg",
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381285/bettinaswimwear/catalogo/perla/perla/perla_1.png",
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794158938/bettinaswimwear/catalogo/perla/perla/perla.png"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381276/bettinaswimwear/catalogo/perla/perla/perla_y_acesiorios.jpg",
+                                                                "valor": 250000
+                                                }
+                                ]
                 },
                 {
-                    "nombre": "Palma",
-                    "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1794158940/bettinaswimwear/catalogo/palma/rosado/palm.png",
-                    "variantes": [
-                        {
-                            "nombre": "Blanco",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794158940/bettinaswimwear/catalogo/palma/rosado/palm.png",
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794158942/bettinaswimwear/catalogo/palma/verde_oliva/palma.png"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794158940/bettinaswimwear/catalogo/palma/rosado/palm.png",
-                            "valor": 250000
-                        }
-                    ]
+                                "nombre": "Palma",
+                                "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1795750749/bettinaswimwear/catalogo/palma/rosado/palm.jpg",
+                                "variantes": [
+                                                {
+                                                                "nombre": "Blanco",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1795750749/bettinaswimwear/catalogo/palma/rosado/palm.jpg",
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794158942/bettinaswimwear/catalogo/palma/verde_oliva/palma.png"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1795750749/bettinaswimwear/catalogo/palma/rosado/palm.jpg",
+                                                                "valor": 250000
+                                                }
+                                ]
                 },
                 {
-                    "nombre": "Saint",
-                    "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1794381339/bettinaswimwear/catalogo/saint/azul/saint_azul.png",
-                    "variantes": [
-                        {
-                            "nombre": "Azul",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381339/bettinaswimwear/catalogo/saint/azul/saint_azul.png"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381339/bettinaswimwear/catalogo/saint/azul/saint_azul.png",
-                            "valor": 250000
-                        },
-                        {
-                            "nombre": "Terracota",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794158947/bettinaswimwear/catalogo/saint/terracota/saint.png"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794158947/bettinaswimwear/catalogo/saint/terracota/saint.png",
-                            "valor": 250000
-                        }
-                    ]
+                                "nombre": "Saint",
+                                "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1794381339/bettinaswimwear/catalogo/saint/azul/saint_azul.png",
+                                "variantes": [
+                                                {
+                                                                "nombre": "Azul",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381339/bettinaswimwear/catalogo/saint/azul/saint_azul.png"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381339/bettinaswimwear/catalogo/saint/azul/saint_azul.png",
+                                                                "valor": 250000
+                                                },
+                                                {
+                                                                "nombre": "Terracota",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1795750752/bettinaswimwear/catalogo/saint/terracota/saint.png"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1795750752/bettinaswimwear/catalogo/saint/terracota/saint.png",
+                                                                "valor": 250000
+                                                }
+                                ]
                 },
                 {
-                    "nombre": "Marina",
-                    "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1794158951/bettinaswimwear/catalogo/marina/verde/marina_verde.png",
-                    "variantes": [
-                        {
-                            "nombre": "Verde",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794158951/bettinaswimwear/catalogo/marina/verde/marina_verde.png"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794158951/bettinaswimwear/catalogo/marina/verde/marina_verde.png",
-                            "valor": 250000
-                        }
-                    ]
+                                "nombre": "Marina",
+                                "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1795750808/bettinaswimwear/catalogo/marina/verde/marina_verde.png",
+                                "variantes": [
+                                                {
+                                                                "nombre": "Verde",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1795750808/bettinaswimwear/catalogo/marina/verde/marina_verde.png"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1795750808/bettinaswimwear/catalogo/marina/verde/marina_verde.png",
+                                                                "valor": 250000
+                                                }
+                                ]
                 },
                 {
-                    "nombre": "Bendita",
-                    "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1794158954/bettinaswimwear/catalogo/bendita/rosado/bendita_rosado.png",
-                    "variantes": [
-                        {
-                            "nombre": "Rosado",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794158954/bettinaswimwear/catalogo/bendita/rosado/bendita_rosado.png"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794158954/bettinaswimwear/catalogo/bendita/rosado/bendita_rosado.png",
-                            "valor": 300000
-                        }
-                    ]
+                                "nombre": "Bendita",
+                                "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1795750815/bettinaswimwear/catalogo/bendita/rosado/bendita_rosado.png",
+                                "variantes": [
+                                                {
+                                                                "nombre": "Rosado",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1795750815/bettinaswimwear/catalogo/bendita/rosado/bendita_rosado.png"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1795750815/bettinaswimwear/catalogo/bendita/rosado/bendita_rosado.png",
+                                                                "valor": 300000
+                                                }
+                                ]
                 },
                 {
-                    "nombre": "Coconut",
-                    "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1794381411/bettinaswimwear/catalogo/coconut/unico/coconut.png",
-                    "variantes": [
-                        {
-                            "nombre": "Única referencia",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381411/bettinaswimwear/catalogo/coconut/unico/coconut.png"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381411/bettinaswimwear/catalogo/coconut/unico/coconut.png",
-                            "valor": 250000
-                        }
-                    ]
+                                "nombre": "Coconut",
+                                "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1794381411/bettinaswimwear/catalogo/coconut/unico/coconut.png",
+                                "variantes": [
+                                                {
+                                                                "nombre": "Única referencia",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1794381411/bettinaswimwear/catalogo/coconut/unico/coconut.png"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794381411/bettinaswimwear/catalogo/coconut/unico/coconut.png",
+                                                                "valor": 250000
+                                                }
+                                ]
                 },
                 {
-                    "nombre": "Marfil",
-                    "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1794158957/bettinaswimwear/catalogo/marfil/unico/marfil.jpg",
-                    "variantes": [
-                        {
-                            "nombre": "Única referencia",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794158957/bettinaswimwear/catalogo/marfil/unico/marfil.jpg"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794158957/bettinaswimwear/catalogo/marfil/unico/marfil.jpg",
-                            "valor": 250000
-                        }
-                    ]
+                                "nombre": "Marfil",
+                                "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1795750818/bettinaswimwear/catalogo/marfil/unico/marfil.jpg",
+                                "variantes": [
+                                                {
+                                                                "nombre": "Única referencia",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1795750818/bettinaswimwear/catalogo/marfil/unico/marfil.jpg"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1795750818/bettinaswimwear/catalogo/marfil/unico/marfil.jpg",
+                                                                "valor": 250000
+                                                }
+                                ]
                 },
                 {
-                    "nombre": "Sirena",
-                    "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1794158957/bettinaswimwear/catalogo/sirena/unico/sirena.jpg",
-                    "variantes": [
-                        {
-                            "nombre": "Única referencia",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794158957/bettinaswimwear/catalogo/sirena/unico/sirena.jpg"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794158957/bettinaswimwear/catalogo/sirena/unico/sirena.jpg",
-                            "valor": 250000
-                        }
-                    ]
+                                "nombre": "Sirena",
+                                "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1795750820/bettinaswimwear/catalogo/sirena/unico/sirena.jpg",
+                                "variantes": [
+                                                {
+                                                                "nombre": "Única referencia",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/v1795750820/bettinaswimwear/catalogo/sirena/unico/sirena.jpg"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1795750820/bettinaswimwear/catalogo/sirena/unico/sirena.jpg",
+                                                                "valor": 250000
+                                                }
+                                ]
                 },
                 {
-                    "nombre": "Solea",
-                    "refImg": "https://res.cloudinary.com/juf33buk/image/upload/v1794158960/bettinaswimwear/catalogo/solea/unico/solea.png",
-                    "variantes": [
-                        {
-                            "nombre": "Única referencia",
-                            "fotos": [
-                                "https://res.cloudinary.com/juf33buk/image/upload/v1794158960/bettinaswimwear/catalogo/solea/unico/solea.png"
-                            ],
-                            "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/v1794158960/bettinaswimwear/catalogo/solea/unico/solea.png",
-                            "valor": 250000
-                        }
-                    ]
+                                "nombre": "Solea",
+                                "refImg": "https://res.cloudinary.com/juf33buk/image/upload/f_auto,q_auto,c_scale,w_1280/v1795748190/sh0rcisrrupe82btxlcg.jpg",
+                                "variantes": [
+                                                {
+                                                                "nombre": "Única referencia",
+                                                                "fotos": [
+                                                                                "https://res.cloudinary.com/juf33buk/image/upload/f_auto,q_auto,c_scale,w_1280/v1795748190/sh0rcisrrupe82btxlcg.jpg"
+                                                                ],
+                                                                "refFoto": "https://res.cloudinary.com/juf33buk/image/upload/f_auto,q_auto,c_scale,w_1280/v1795748190/sh0rcisrrupe82btxlcg.jpg",
+                                                                "valor": 250000
+                                                }
+                                ]
                 }
-            ]
+]
         };
 
         let categoriaActiva = null;
