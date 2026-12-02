@@ -1,11 +1,14 @@
 # Contexto del Proyecto — Bettina Swimwear
 
-> **Última actualización:** 26 de Noviembre, 2026  
+> **Última actualización:** 1 de Diciembre, 2026  
 > **Archivo de control:** `CONTEXTO.md` (Memoria persistente según regla `@AGENTS.md`)
 
 ---
 
 ## 1. Estado Actual y Cambios Recientes (Lo que ya está hecho)
+
+* **Analítica y Seguimiento (Meta Pixel):**
+  * Se integró el **Meta Pixel** (`ID: 1719820843055581`) en el `<head>` de `index.html` antes del cierre `</head>` (incluyendo el `<noscript>` de respaldo y el evento `PageView`).
 
 * **Bloque de Descuento (20% OFF):**
   * Se actualizó la imagen del bloque de descuento en `index.html` con la nueva referencia `bendita_rosado.png` desde Cloudinary (`v1794158954/bettinaswimwear/catalogo/bendita/rosado/bendita_rosado.png`), manteniendo intactas las optimizaciones web de Cloudinary (`f_auto,q_auto,c_scale,w_1280`) y el atributo `alt="Mujer en traje de baño"`.
